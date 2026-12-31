@@ -1,0 +1,109 @@
+{
+ "films": [
+  {
+   "id": "lancement",
+   "titre": "Saloum Art, le lancement",
+   "categorie": "Identité",
+   "description": "Le compte à rebours vers l’ouverture du studio.",
+   "duree": "0:39"
+  },
+  {
+   "id": "aida",
+   "titre": "PyKindy, la pub avec Aïda",
+   "categorie": "Publicité",
+   "description": "Une étudiante bloquée par ses erreurs découvre la plateforme d’exercices Python.",
+   "duree": "1:05"
+  },
+  {
+   "id": "code",
+   "titre": "Ton code, c’est ton argent",
+   "categorie": "Sensibilisation",
+   "description": "Une île en 3D pour apprendre à ne jamais donner son code de transfert.",
+   "duree": "1:03"
+  },
+  {
+   "id": "parlemoi",
+   "titre": "Parle-moi, épisode 1",
+   "categorie": "Série animée",
+   "description": "Une série animée de confidences : dans ce premier épisode, Aïcha ose dire sa vérité.",
+   "duree": "1:59"
+  },
+  {
+   "id": "marietou",
+   "titre": "Parle-moi, Marietou",
+   "categorie": "Série animée",
+   "description": "Marietou, couturière, fait les comptes de tout ce qu’elle a donné par amour.",
+   "duree": "2:03"
+  },
+  {
+   "id": "almamy",
+   "titre": "L’Almamy du Rip",
+   "categorie": "Documentaire",
+   "description": "L’histoire de Nioro du Rip et de Maba Diakhou Bâ, en cartes et archives.",
+   "duree": "1:51"
+  },
+  {
+   "id": "deux-nioro",
+   "titre": "Deux Nioro",
+   "categorie": "Documentaire",
+   "description": "L’ouverture : un globe, deux villes, une même histoire.",
+   "duree": "0:22"
+  },
+  {
+   "id": "festival",
+   "titre": "Festival Éco-Culturel de Nioro du Rip",
+   "categorie": "Événement",
+   "description": "L’annonce du festival d’avril 2027, en une de journal puis en affiche.",
+   "duree": "0:22"
+  },
+  {
+   "id": "teaser",
+   "titre": "Festival de Nioro, le teaser",
+   "categorie": "Événement",
+   "description": "Culture, nature, graffiti : le festival d’avril 2027 en images cinématographiques.",
+   "duree": "0:45"
+  },
+  {
+   "id": "dbd",
+   "titre": "Dakar Bitcoin Days 2026",
+   "categorie": "Événement",
+   "description": "L’annonce de la quatrième édition, les 27 et 28 novembre 2026.",
+   "duree": "0:35"
+  },
+  {
+   "id": "ndh",
+   "titre": "Nuit du Hack Dakar 2026",
+   "categorie": "Événement",
+   "description": "Une nuit de cybersécurité racontée heure par heure, jusqu’à l’aube.",
+   "duree": "0:34"
+  },
+  {
+   "id": "agentmath",
+   "titre": "AgentMath",
+   "categorie": "Publicité",
+   "description": "Un film à l’encre de Chine pour un assistant des professeurs de mathématiques.",
+   "duree": "1:00"
+  },
+  {
+   "id": "tabadian",
+   "titre": "Tabadian Agro",
+   "categorie": "Publicité",
+   "description": "Un ordinateur en 3D ouvre la boutique en ligne d’arachide et de maïs.",
+   "duree": "0:43"
+  },
+  {
+   "id": "geotracker",
+   "titre": "GEO-TRACKER",
+   "categorie": "Application",
+   "description": "Une ville miniature pour suivre les bus de Dakar en temps réel.",
+   "duree": "0:43"
+  },
+  {
+   "id": "pykindy-notif",
+   "titre": "PyKindy, notifications",
+   "categorie": "Publicité",
+   "description": "Le téléphone d’un étudiant, de l’erreur à l’autonomie.",
+   "duree": "0:47"
+  }
+ ]
+}
